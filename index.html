@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f6">
+  <meta name="description" content="The Love Letter — تجربة رومانسية من 4U Celebrations">
+  <meta name="google" content="notranslate">
+  <title>Maryoma♡</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+  <div class="paper-particles" id="paperParticles"></div>
+  <div class="rose-particles" id="roseParticles"></div>
+
+  <header class="navbar">
+    <a class="brand" href="https://mohvmed-imvm.github.io/4U-celebration/" aria-label="4U Celebrations">
+      <span class="brand-logo">4U</span>
+      <span class="brand-caption">celebrations</span>
+    </a>
+  </header>
+
+  <main>
+    <section class="intro" id="intro">
+      <div class="intro-frame"></div>
+
+      <div class="intro-content">
+        <p class="intro-kicker" data-i18n="introKicker">A LETTER FROM THE HEART</p>
+        <div class="intro-ornament" aria-hidden="true">♡</div>
+        <p class="intro-small" data-i18n="introSmall">THERE IS SOMETHING FOR YOU</p>
+
+        <h1 class="intro-title" data-i18n="introTitle">كل سنة وانتي مكانك جوا قلبي</h1>
+
+        <p class="intro-description" data-i18n="introDescription">
+كل يوم وانتي معايا احلي من ال قبله...
+        </p>
+
+        <button class="primary-button" id="beginBtn">
+          <span data-i18n="beginButton">افتح الهدية</span>
+          <span class="button-arrow">♡</span>
+        </button>
+
+        <p class="intro-footnote" data-i18n="introFootnote">
+          TAKE YOUR TIME · READ EVERY WORD
+        </p>
+      </div>
+    </section>
+
+    <section class="letter-experience" id="letterExperience" hidden>
+      <div class="section-heading">
+        <p class="section-kicker" data-i18n="sectionKicker">A LITTLE PIECE OF MY HEART</p>
+        <h2 class="pap" data-i18n="sectionTitle">ممكن الجواب ده اعرف اوصلك منو ال عايز اقولهولك</h2>
+        <p class="section-description" data-i18n="sectionDescription">
+          كل ضغطة هتفتحلك سطر من اللي جوا قلبي
+        </p>
+      </div>
+
+      <div class="letter-scene">
+        <div class="scene-glow"></div>
+
+        <div class="envelope-wrap" id="envelopeWrap">
+          <div class="envelope" id="envelope">
+            <div class="envelope-back"></div>
+
+            <div class="letter-paper" id="letterPaper">
+              <div class="paper-inner">
+                <p class="letter-date" data-i18n="letterDate">A LETTER JUST FOR YOU</p>
+                <div class="paper-divider"><span>♡</span></div>
+
+                <p class="letter-greeting" data-i18n="letterGreeting">
+مريومتي
+                </p>
+
+                <div class="letter-lines" id="letterLines" aria-live="polite">
+                  <p class="letter-line" data-i18n="line1">يوم 21ديسمبر الجاى هتم تلات سنين بحبك وقلبى بيعشقك وبيموت فيكى واتمنا الرضا ترضى علشان بحبك بحب كل تفصيله فيكى كل حاجة فيكى</p>
+                  <p class="letter-line" data-i18n="line2">تلقائيتك شكلك ملامحك شكلك وانتى بتتكلمى وايدك بتتحرك ورفعت الحاجب شكلك وانتى مبسوطه وبتضحكى بحبك علشان انتى انسانه</p>
+                  <p class="letter-line" data-i18n="line3">مستحيل تشوف فيها كل الحلو دى بجد انا كا انسان كان ليا احلام كتيره اوى مثلا ابقا حارس مرمى وفعلا لحد دلوقتي انا حارس مرمى كورة</p>
+                  <p class="letter-line" data-i18n="line4">كويس اوى اوى بس السن والجسم كان ليها حكم فا ببص لقيتك انتى الحلم بتاعى انتى الانجاز بدخولك حياتى حتا واحنا اخوات وكنا صحاب والفترة</p>
+                  <p class="letter-line" data-i18n="line5">الاعظم الى قربتنا من بعض والى لحد دلوقتي وصلتنى مرحله العشق ليكى ي حبيبتي ي نور عيني انتى الانجاز والحلم الى بنام وبحلم بيه كل</p>
+                  <p class="letter-line" data-i18n="line6">ليله انك تكوني ليا وجمبى وسندى وانا سندك حتا واحنا بعيد وقلبى بيخاف عليكى وعلى كل حاجة بتحصلك ي حبيبتي انتى الانجاز الى حصل فى</p>
+                  <p class="letter-line" data-i18n="line7">حياتى انتى الى ربنا بعتك ليا راحه ليا وانا بقولك انتى اعظم انجازتى وهفضل معاكى لحد ما تكوني فى بيتى على سنه الله ورصولها ان شاءلله ي حبيبتي عاوز اقولك الحب مش حب اطفال ولا ايام ثانوي احنا كبرنا</p>
+                  <p class="letter-line" data-i18n="line8">والحب ده والعشق ده بقا حاجة اسمها انى عاوز نكون مخطوبين ونعيش ايام حياتنا ونتجوز ونعمل كل حاجة حلوة ويكون بقا موده ورحمه ومن وسط كل الطرق وكل الاحتمالات والحكايات قلبى هيفضل يعرف طريقه</p>
+                  <p class="letter-line" data-i18n="line9">ليكى حتا لو كنتى فين قلبى لما بيدا ينبض جامد واحس انك حوليا موجودة فى المكان ببقا حاسسس ومش علشان الحكايه علشان انتى الانسانه الى عاوز اكمل معاها حكايتنا مع بعض انتى اعظم وافضل اختيارى وانتى اعظم انجازتى ي حبيبتي ونور عيني بحبك اوى ي روما ❤️❤️❤️❤️</p>
+                </div>
+
+                <p class="letter-signoff" data-i18n="letterSignoff">بحبك</p>
+                <p class="letter-signature" data-i18n="letterSignature">Your Person ♡</p>
+              </div>
+            </div>
+
+            <div class="envelope-front"></div>
+            <div class="envelope-pocket"></div>
+
+            <button class="wax-seal" id="waxSeal" aria-label="افتح الظرف">
+              <span>♡</span>
+            </button>
+          </div>
+        </div>
+
+        <p class="envelope-hint" id="envelopeHint" data-i18n="envelopeHint">
+          اضغط على ختم القلب عشان تفتح الجواب
+        </p>
+
+        <div class="letter-progress">
+          <div class="letter-progress-top">
+            <span data-i18n="progressLabel">كلمات من قلبي</span>
+            <span id="lineCounter">0 / 9</span>
+          </div>
+
+          <div class="progress-track">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+        </div>
+
+
+
+        <p class="tap-hint" id="tapHint" hidden data-i18n="tapHint">
+          خد وقتك .. مفيش حاجة مستعجلة
+        </p>
+      </div>
+    </section>
+
+    <section class="memories-section" id="memoriesSection" hidden>
+      <div class="section-heading">
+        <h2 data-i18n="memoriesTitle">اكتر حاجه عيوني بتحب تشوفها</h2>
+        <p class="section-description" data-i18n="memoriesDescription">
+عيوني بتحبك قبل قلبي...
+        </p>
+      </div>
+
+      <div class="memory-grid">
+        <figure class="memory-card memory-card-large">
+          <img src="photo1.jpg" alt="Couple holding hands" loading="lazy">
+          <figcaption data-i18n="memoryCaption1">ازيك ي حبيبتي عامله المرداى كانت عاوز اعمل حاجة جديدة فى مميز زى يوم عيد ميلادك اليوم ده بجد احسن يوم فى التاريخ هو يوم 29/11/2006 كان بالتحديد يوم الأربعاء احسن يوم فى الدنيا كلها حرفيا المرادى الهدية  جديدة عليكى هى ان بجيب اكتر صور بحبها ليكى او ليها جويا مشاعر وحب كبير زى صورة الورد كانت أول مره اجيب فيها ورد ليكى مش هنسا كنتى مبسوطه ازاي وفرحانه انى جبتلك ورد وفعلا انتى كنت اول حد فى عمرى اجبلو ورد علشان الورد لغة حب ومودة بينى وبينك تحس ان الورد بيقول حاجة انت مش عارف تقولها للقدمك وانا جبتو ليكى كنا ساعتها لسا رجعين حسيت ان الورد بقا بيربط بينا حب وبيكبر الحب ده وكنت فرحان او ان احلا حاجة فى عمرى ربنا يخليها ليا يارب بدا يكون بينا حب كبير حب اننا مع بعض فى كل حاجة وبنشجع بعض فعلا كنت فرحان بجد صورة الوردة من الصور الى بحبها اوى لينا اوى لأسباب عشان اول مره اجيب فيها ورد ليكى واول مره احس انى عبرت عن حبى ليكى بشى غير الكلام والهديا فا صورة الورد ليها حب كبير اوى جويا ومن احلا ايام حياتى اليوم ده حرفيا بحبك ي ميمو ❤❤❤❤❤❤❤</figcaption>
+        </figure>
+
+        <figure class="memory-card" >
+          <img src="photo2.jpg" alt="Romantic roses" loading="lazy">
+          <figcaption data-i18n="memoryCaption2">ومع تاني صورة ليكى بحبها اوى عشان هى الصورة الاقرب لي قلبى هى ان عيونك الى بعشقها والى بحبها اوى بقدر اشوف عيونك بوضوح وبقعد اقول انا وقعت فى حب العيون دى وقعت فى حب الجمال والحلوة دى وكل ما اشوفها بقعد اقول بسم الله ماشاء الله بجد عيونك حلوة اوى وجميله اوى عشان كل تفصيله فيكى جميله ضحكتك ملامحك شكلك الى بسم الله ماشاء الله جميله اوى ربنا خلقك مميزة عن بنات كتيره باحترامك ادابك اخلاقك وتربيت اما تيته فاطمة ليكى واهلك بجد مفيش حد فى جمال كده زيك ولا عندو زي الى عندك وعيونك القمر الى  ببص ليها بقلبى مش بعيونى قلبى الى بيرقص لما يشوفك ويشوف عيونك وبينبض بعرف كل مره انى قلبى عدا مرحلة الحب بقا فى مرحله العشق انتى العشق الاول لى مدى الحياة بحبك اوى ي مريومتى ❤❤❤❤</figcaption>
+        </figure>
+
+        <figure class="memory-card" >
+          <img src="photo3.jpg" alt="Romantic couple" loading="lazy">
+          <figcaption data-i18n="memoryCaption3">الصورة دى بقا بحبها اوى برضو وحبى ليها وعشقى ليها كبير لدرجه كبير هقولك ليه هتقولى صورة عادية لا لانك كنتى متغفله ساعتها يعنى الضحكه الجميلة والبرئيه ونظرة عيونك الجمال دول وشعر حضرتك الى باين ده كلو حاجة فيكى هنا كانت بتتعامل بتلقائيه جدا مش ضحكه متصنعه اضحك علشان الصورة ولا اعمل ايه علشان الصورة لا كانتى بتضحكى بتلقائيه جدا وشكلك حلو اوى لانك انسانه مش موذيه ولا وحشه خالص لا عشان انتى انسانه قلبك ابيض نضيفه سالكه وحلوة اوى بجد وقمر اوى وجميله اوى وعيونك ماشاء الله تبارك الرحمن بجد ملامحك حرفيا مشوفتش زيها ومستحيل يكون حد زيك غير بنتك وتاخد كل حاجة منك حتا طريقه كلامك زى الاطفال الصغيرين لما يجو يتكلمو يقعدو يحركو اديهم مع كل حرف حاجة بتطلع منك بتلقائيه بكل بساطه بتفرحنى اوى لان الجمل والبراءة فيكى حلوة اوى اوى ومش متصنعه حاجة فيكى ربنا خلقك كده ي احلا حاجة فى عمرى بحبك ي مريوم ❤❤❤❤❤</figcaption>
+        </figure>
+        <figure class="memory-card" >
+          <img src="photo4.jpg" alt="Romantic couple" loading="lazy">
+          <figcaption data-i18n="memoryCaption3">ونيجى عند اخر صورة علشان البيدج بس ومش علشان اخر صورة يبقا مفيش صور تاني لا فيه صور تاني وفيه صور بحبها اوى ليكى ومشاعر حلوة ليكى زى صورتك بالفستان السك البيبى بلو وصورك فى الجامعه بى السوت الخضرا وشكلك فى الكرديجان البيج وصورك فى فرح كريم احمد بس الصورة دي كلها جمال وحلوة هتقولى انا كنت لسا بيبى هقولك انا بعشق البيبى ما بالك بعشقك وانتى كبيرة وانتى بيبى هعشقك اوى اوى شكلك بيبى وصغنونه كده وقمر وعسل اوى ضحكتك وجمالك وملامحك العسل وشكلك البريئة الحلو عيونك من صغيرك جميله وعسل اوى شكلك قمر  ولمعه عيونك  شكلك  بسم  الله ماشاء الله بجد وانتى حتا بيبى مش عارف حاجة انتى ربنا مديكى نعمه انك احسن وافضل واجمل بنوته فى الدنيا كلها حرفيا وشكل الشوز بتاعتك الجميله الحلوة والفيونكا العسل دى ولا شكلك وانتى بتضحكى وايدك عاوزة تنزل الدريس شكلك كل حاجة فيكى حلوة عشان لسه بيبى وكل حاجة طالعه من القلب من غير اى حاجة ولحد يومنا ده اللي هو 29/11/2026 كل حاجة فيكى بتطلع بتلقائيه جدا وحب وشكلك زى ما تكون بيبى وصغنونه وحاجه قمورة اوى وعسل بجد ربنا يخليكي ليا وميحرمنيش منك أبداً بحبك اوى ي رومى ❤❤❤❤❤</figcaption>
+        </figure>
+      </div>
+
+      <p class="photo-note" data-i18n="photoNote">
+انزل تحت شويه..
+      </p>
+    </section>
+
+    <section class="final-section" id="finalSection" hidden>
+      <div class="final-card">
+        <div class="final-decoration decoration-one">♡</div>
+        <div class="final-decoration decoration-two">✿</div>
+
+        <p class="final-kicker" data-i18n="finalKicker">IF I HAD TO CHOOSE AGAIN</p>
+        <div class="final-heart">♥</div>
+
+        <h2 data-i18n="finalTitle">ولو رجع بيا الزمن، هختارك تاني</h2>
+
+        <p class="final-message" data-i18n="finalMessage">
+كل سنه وانتى طيبه ي نور عيني واحلا 20سنه وانتى جويا ومعايا وبحبك وبحب كل ثانية واحنا مع بعض ومعايا فى كل حاجة في حياتى ي احلا حاجة فى عمرى ي نفسي Happy birthday Maryumtii❤❤❤💘🫂
+        </p>
+
+        <p class="final-signature" data-i18n="finalSignature">بحبك♡</p>
+        <div class="final-divider"><span>♡</span></div>
+
+        <p class="final-bottom" data-i18n="finalBottom">SOME WORDS ARE FOREVER</p>
+
+        <button class="outline-button" id="readAgainBtn">
+          <span data-i18n="readAgain">اقرأ الجواب من الأول</span>
+          <span>↻</span>
+        </button>
+      </div>
+    </section>
+  </main>
+        <button class="primary-button next-line-button" id="nextLineBtn" hidden>
+          <span data-i18n="nextButton">افتحي السطر اللي بعده</span>
+          <span class="button-arrow">♡</span>
+        </button>
+  <footer class="site-footer">
+    <p class="made-with">MADE BY 4U</p>
+  </footer>
+
+  <audio id="loveMusic" src="love.mp3" loop preload="none"></audio>
+
+  <!-- Demo modal -->
+  <div class="modal-backdrop" id="demoModal" hidden>
+    <section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="demoTitle">
+      <button class="modal-close" id="closeDemo" aria-label="Close">×</button>
+      <div class="modal-heart">♡</div>
+      <p class="modal-kicker" data-i18n="modalKicker">A LITTLE NOTE</p>
+      <h2 id="demoTitle" data-i18n="modalTitle">ده نموذج تجريبي</h2>
+
+      <p data-i18n="modalText">
+        كل حاجة في النموذج قابلة للتغيير، من الكلام والصور للألوان والموسيقى والتفاصيل الخاصة بيكم.
+      </p>
+
+      <a class="primary-button modal-order" href="https://mohvmed-imvm.github.io/4U-celebration/" data-i18n="modalOrder">
+        اطلب تصميمك الخاص ↗
+      </a>
+
+      <p class="modal-footnote" data-i18n="modalFootnote">YOUR STORY · YOUR STYLE · YOUR MOMENT</p>
+    </section>
+  </div>
+
+  <!-- Settings modal -->
+  <div class="modal-backdrop" id="settingsModal" hidden>
+    <section class="modal-card settings-card" role="dialog" aria-modal="true" aria-labelledby="settingsTitle">
+      <button class="modal-close" id="closeSettings" aria-label="Close">×</button>
+      <p class="modal-kicker" data-i18n="settingsKicker">YOUR EXPERIENCE</p>
+      <h2 id="settingsTitle" data-i18n="settingsTitle">الإعدادات</h2>
+
+      <div class="setting-row">
+        <span data-i18n="languageSetting">اللغة</span>
+        <button class="setting-action" id="settingsLanguageBtn">English</button>
+      </div>
+
+      <div class="setting-row">
+        <span data-i18n="themeSetting">المظهر</span>
+        <button class="setting-action" id="themeBtn">الوضع الفاتح</button>
+      </div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
